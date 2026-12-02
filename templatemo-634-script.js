@@ -214,7 +214,7 @@ const Sound=(function(){
     voice({freq:[[0,880]],gain:[[.012,.016],[.9,.0001,'exp']],dur:.95});
     voice({freq:[[0,293.66]],gain:[[.02,.025],[1.3,.0001,'exp']],dur:1.35});
   }
-  // second bed: bamboo flute phrases over an open fifth, with a far temple bell now and then
+  // second bed: bamboo flhoodute phrases over an open fifth, with a far temple bell now and then
   function flute(fr,g,delay,dur){
     dur=dur||rr(1.8,3.2);
     voice({freq:[[0,fr*.97],[.22,fr],[dur,fr*.996]],gain:[[.28,g],[dur*.55,g*.8],[dur,.0001,'exp']],dur,delay,lp:1900,vib:[5.4,fr*.009,.9]});
